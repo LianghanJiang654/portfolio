@@ -13,8 +13,7 @@ function Home() {
       </p >
 
       <p>
-        Passionate about web development,
-        Java programming and software design.
+        Aspiring full-stack developer with hands-on experience in React, Node.js, and MongoDB
       </p >
 
       <Link to="/about">
