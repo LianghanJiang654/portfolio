@@ -18,6 +18,7 @@ function Projects() {
             <img
               src={studentImg}
               className="card-img-top"
+              loading="lazy"
               alt="Student System"
             />
 
@@ -42,6 +43,7 @@ function Projects() {
             <img
               src={portfolioImg}
               className="card-img-top"
+              loading="lazy"
               alt="Portfolio"
             />
 
@@ -66,6 +68,7 @@ function Projects() {
             <img
               src={serverImg}
               className="card-img-top"
+              loading="lazy"
               alt="TaskFlow Backend"
             />
 

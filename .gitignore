@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Cypress artifacts
+cypress/videos/
+cypress/screenshots/

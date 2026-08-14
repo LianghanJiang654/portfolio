@@ -11,6 +11,7 @@ function About() {
         src={photo}
         alt="Profile"
         width="220"
+        loading="lazy"
         className="rounded-circle my-4"
       />
 
